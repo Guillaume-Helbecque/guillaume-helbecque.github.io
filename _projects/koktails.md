@@ -4,7 +4,7 @@ title: PEPR NumPEx KOKTAILS
 description: Kokkos by translation and interoperability leveraged in software
 img:
 importance: 2
-category: international inria
+category: "national"
 giscus_comments: true
 ---
 
