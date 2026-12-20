@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://helbecque.github.io/sitemap.xml
+Sitemap: https://guillaume-helbecque.github.io/sitemap.xml
