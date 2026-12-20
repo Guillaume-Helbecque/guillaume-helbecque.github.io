@@ -1,8 +1,8 @@
-github_users:
-  - Guillaume-Helbecque
-
 repo_description_lines_max: 2
 
-github_repos:
+my_repos:
   - Guillaume-Helbecque/P3D-DFS
   - Guillaume-Helbecque/GPU-accelerated-tree-search-Chapel
+
+contributor_repos:
+  - chapel-lang/chapel
