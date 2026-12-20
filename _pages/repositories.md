@@ -1,10 +1,9 @@
 ---
 layout: page
 permalink: /repositories/
-title: repositories
+title: Software
 description:
-nav: true
-nav_order: 4
+nav: false
 ---
 
 {% if site.data.repositories.my_repos %}

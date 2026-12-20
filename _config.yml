@@ -193,6 +193,8 @@ exclude:
   - gems/
   - migrations/
   - vendor
+  - _pages/repositories.md
+  - _pages/projects.md
 keep_files:
   - CNAME
   - .nojekyll
