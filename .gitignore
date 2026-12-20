@@ -15,6 +15,7 @@ node_modules/
 output/playwright/
 test-results/
 vendor
+_bibliography/papers.md
 
 # Python bytecode from bin/ helper scripts
 __pycache__/

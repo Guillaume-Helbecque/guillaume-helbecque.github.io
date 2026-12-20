@@ -195,6 +195,7 @@ exclude:
   - vendor
   - _pages/repositories.md
   - _pages/projects.md
+  - _pages/supervision.md
 keep_files:
   - CNAME
   - .nojekyll
