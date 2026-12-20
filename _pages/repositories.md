@@ -15,6 +15,7 @@ nav_order: 4
     {% include repository/repo.liquid repository=repo %}
   {% endfor %}
 </div>
+---
 {% endif %}
 
 {% if site.data.repositories.contributor_repos %}
