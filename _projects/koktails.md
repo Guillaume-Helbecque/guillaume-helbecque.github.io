@@ -4,12 +4,10 @@ title: PEPR NumPEx KOKTAILS
 description: Kokkos by translation and interoperability leveraged in software
 img:
 importance: 2
-category: work
+category: international inria
 giscus_comments: true
 ---
 
-PEPR NumPEx KOKTAILS
-Kokkos by translation and interoperability leveraged in software
 PI : S. De Chaisemartin (IFPEN)
 Partenaires : IFPEN, CEA, CNRS, ONERA, Inria
 1 750 000e

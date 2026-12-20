@@ -4,12 +4,10 @@ title: ANR/FNR UltraBO
 description: Ultra-scale Computing for solving Big Optimization Problems
 img:
 importance: 1
-category: work
+category: international
 related_publications: true
 ---
 
-ANR/FNR UltraBO
-Ultra-scale Computing for solving Big Optimization Problems
 PI : N. Melab (Université de Lille), G. Danoy (Université du Luxembourg)
 Partenaires : Université de Lille, Université du Luxembourg
 553 665e
