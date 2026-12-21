@@ -10,8 +10,8 @@ related_publications: true
 fundings: "553 665€"
 
 pi:
-  - "Nouredine Melab – Université de Lille"
-  - "Grégoire Danoy – Université du Luxembourg"
+  - "Nouredine Melab (Université de Lille)"
+  - "Grégoire Danoy (Université du Luxembourg)"
 
 partners:
   - "Université de Lille (France)"

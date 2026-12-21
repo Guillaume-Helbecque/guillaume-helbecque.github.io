@@ -1,0 +1,43 @@
+{% if include.entries %}
+<h2>{{ include.title }}</h2>
+
+<div class="supervision">
+  {% assign sorted = include.entries | sort: "start_date" | reverse %}
+  {% for thesis in sorted %}
+    <div class="mb-4">
+      <h5 class="mb-1">{{ thesis.title }}</h5>
+      <div>
+        <strong>
+          {%- if thesis.students -%}
+            {%- for student in thesis.students -%}
+              {%- unless forloop.first -%}{%- if forloop.last %} and {% else %}, {% endif -%}{%- endunless -%}
+              {{ student.first_name }} {{ student.last_name }}
+            {%- endfor -%}
+          {%- else -%}
+            {{ thesis.student.first_name }} {{ thesis.student.last_name }}
+          {%- endif -%}
+        </strong>,
+        {{ thesis.institution }},
+        {% assign start = thesis.start_date | append: "-01" %}{{ start | date: "%b %Y" }} –
+        {% if thesis.end_date %}{% assign end = thesis.end_date | append: "-01" %}{{ end | date: "%b %Y" }}{% else %}present{% endif %}
+        {% if thesis.end_date %}
+          {% assign from = thesis.start_date | split: "-" %}
+          {% assign to = thesis.end_date | split: "-" %}
+          {% assign years = to[0] | minus: from[0] %}
+          {% assign months = years | times: 12 | plus: to[1] | minus: from[1] | plus: 1 %}
+          ({{ months }} {% if months == 1 %}month{% else %}months{% endif %})
+        {% endif %}
+      </div>
+      {% assign cosupervisors = thesis.cosupervisors | default: thesis.cosupervision %}
+      {% if cosupervisors %}
+        <small style="color: var(--global-text-color-light)">
+          Co-supervised with
+          {% for person in cosupervisors %}
+            {{ person.first_name }} {{ person.last_name }}{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        </small>
+      {% endif %}
+    </div>
+  {% endfor %}
+</div>
+{% endif %}

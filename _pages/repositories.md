@@ -14,10 +14,11 @@ nav: false
     {% include repository/repo.liquid repository=repo %}
   {% endfor %}
 </div>
----
 {% endif %}
 
 {% if site.data.repositories.contributor_repos %}
+
+---
 ## Contributor
 
 <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">

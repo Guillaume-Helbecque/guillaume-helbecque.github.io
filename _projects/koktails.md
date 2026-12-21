@@ -1,6 +1,6 @@
 ---
 layout: project
-title: PEPR NumPEx KOKTAILS
+title: ANR KOKTAILS
 description: Kokkos by translation and interoperability leveraged in software
 img:
 importance: 2
@@ -9,7 +9,7 @@ category: "national"
 fundings: "1 750 000€"
 
 pi:
-  - "Stéphane De Chaisemartin – IFPEN"
+  - "Stéphane De Chaisemartin (IFPEN)"
 
 partners:
   - IFPEN

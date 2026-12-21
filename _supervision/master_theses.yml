@@ -1,0 +1,25 @@
+---
+master_theses:
+  - student:
+      first_name: J.-P.
+      last_name: Valois
+    title: "Massively Parallel Exact Optimization for Qubit Allocation in Noisy Quantum Systems"
+    institution: "Université de Lille"
+    start_date: "2025-03"
+    end_date: "2025-08"
+    cosupervision:
+      - first_name: Nouredine
+        last_name: Melab
+      - first_name: Jan
+        last_name: Gmys
+
+  - student:
+      first_name: I.
+      last_name: Tagliaferro
+    title: "Parallel Hybrid Branch-and-Bound for Nvidia and AMD GPUs"
+    institution: "Université du Luxembourg"
+    start_date: "2024-03"
+    end_date: "2024-07"
+    cosupervision:
+      - first_name: Grégoire
+        last_name: Danoy
