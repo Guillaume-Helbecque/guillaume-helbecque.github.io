@@ -1,0 +1,53 @@
+organization:
+  - name: "3rd UltraBO Workshop"
+    role: "Organizer"
+    date: 2026-06
+    place:  "Lille, France"
+    url:
+  - name: "2nd UltraBO Workshop"
+    role: "Organizer"
+    date: 2025-03
+    place: "Lille, France"
+    url:
+  - name: "1st Doctoral Programme in Computer Science and Computer Engineering PhD Day"
+    role: "Co-organizer"
+    date: 2023-10
+    place: "Esch-sur-Alzette, Luxembourg"
+    url:
+
+journal_reviews:
+  - name: "The Journal of Supercomputing"
+    publisher: "Springer Nature"
+    url: "https://link.springer.com/journal/11227"
+  - name: "Cluster Computing"
+    publisher: "Springer Nature"
+    url: "https://link.springer.com/journal/10586"
+  - name: "SoftwareX"
+    publisher: "Elsevier"
+    url: "https://www.sciencedirect.com/journal/softwarex"
+  - name: "Computer Standards & Interfaces"
+    publisher: "Elsevier"
+    url: "https://www.sciencedirect.com/journal/computer-standards-and-interfaces"
+  - name: "Concurrency and Computation: Practice and Experience"
+    publisher: "Wiley"
+    url: "https://onlinelibrary.wiley.com/journal/15320634"
+  - name: "Microprocessors and Microsystems"
+    publisher: "Elsevier"
+    url: "https://www.sciencedirect.com/journal/microprocessors-and-microsystems"
+  - name: "Future Generation Computer Systems"
+    publisher: "Elsevier"
+    url: "https://www.sciencedirect.com/journal/future-generation-computer-systems"
+  - name: "Discover Artificial Intelligence"
+    publisher: "Springer Nature"
+    url: "https://link.springer.com/journal/44163"
+
+conference_reviews:
+  - name: "Conference on Integer Programming and Combinatorial Optimization"
+    abbrv: IPCO
+    url: "https://events.math.unipd.it/ipco2026/"
+  - name: "IEEE World Congress on Computational Intelligence"
+    abbrv: WCCI
+    url: "https://attend.ieee.org/wcci-2026/"
+  - name: "Annual Parallel Applications Workshop, Alternatives To MPI+X"
+    abbrv: PAW-ATM
+    url: "https://sourceryinstitute.github.io/PAW/"

@@ -13,4 +13,7 @@ children:
   - title: divider
   - title: Software
     permalink: /repositories/
+  - title: divider
+  - title: Scientific animation
+    permalink: /scientific-animation/
 ---
