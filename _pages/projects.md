@@ -5,10 +5,7 @@ permalink: /projects/
 description:
 nav: false
 
-display_categories: [
-  "international",
-  "national"
-]
+display_categories: ["international", "national"]
 horizontal: false
 ---
 

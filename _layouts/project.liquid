@@ -5,9 +5,11 @@ layout: default
 <p>{{ page.description }}</p>
 
 <p>
-  <strong>Type:</strong> {{ page.category }}<br>
+  <strong>Type:</strong> {{ page.category -}}
+  <br>
   <strong>Period:</strong> {{ page.begin_date }} – {{ page.end_date }} ({{ page.duration }})<br>
-  <strong>Funding:</strong> {{ page.fundings }}<br>
+  <strong>Funding:</strong> {{ page.fundings -}}
+  <br>
   {% if page.website %}
     <strong>Website:</strong>
     <a href="{{ page.website }}" target="_blank" rel="noopener noreferrer">
@@ -16,7 +18,9 @@ layout: default
   {% endif %}
 </p>
 
-<h3>Project investigator{% if page.pi.size != 1 %}s{% endif %}</h3>
+<h3>
+  Project investigator{% if page.pi.size != 1 %}s{% endif %}
+</h3>
 <ul>
   {% for p in page.pi %}
     <li>{{ p }}</li>

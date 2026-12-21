@@ -1,12 +1,12 @@
 ---
 student_projects:
   - students:
-    - first_name: J.
-      last_name: Mentec
-    - first_name: Q.
-      last_name: Vicens
-    - first_name: A. T.
-      last_name: Karandikar
+      - first_name: J.
+        last_name: Mentec
+      - first_name: Q.
+        last_name: Vicens
+      - first_name: A. T.
+        last_name: Karandikar
     title: "How to Efficiently Compute the Lower Bound in a Branch-and-Bound for the Permutation Flowshop Problem?"
     institution: "Université du Luxembourg"
     start_date: "2024-01"
