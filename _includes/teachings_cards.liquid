@@ -1,0 +1,14 @@
+<div class="row row-cols-1 row-cols-md-3">
+  {% assign known = 'BUT1,L1,BUT2,L2,BUT3,L3,M1,M2' | split: ',' %}
+  {% for wanted in known %}
+    {% assign matching = include.projects | where: 'level', wanted %}
+    {% for project in matching %}
+      {% include teaching_card.liquid %}
+    {% endfor %}
+  {% endfor %}
+  {% for project in include.projects %}
+    {% unless known contains project.level %}
+      {% include teaching_card.liquid %}
+    {% endunless %}
+  {% endfor %}
+</div>

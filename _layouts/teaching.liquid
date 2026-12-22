@@ -5,7 +5,8 @@ layout: default
 
 <p>
   {% if page.formation %}
-    <strong>Formation:</strong> {{ page.formation }}{% if page.level %} ({{ page.level }}){% endif %}
+    <strong>Formation:</strong> {{ page.formation -}}
+    {%- if page.level %} ({{ page.level }}){% endif %}
     <br>
   {% endif %}
   {% if page.category %}

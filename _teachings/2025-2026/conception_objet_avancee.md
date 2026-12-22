@@ -5,7 +5,7 @@ title: "Conception Objet Avancée"
 summary: >
   todo
 
-formation: "Licence"
+formation: "Master"
 category: "Programming"
 
 institution: "Université de Lille"

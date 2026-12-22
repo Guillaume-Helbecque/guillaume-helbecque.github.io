@@ -18,7 +18,7 @@ nav_order: 3
 
   <select id="publication-group" class="form-select">
     <option value="year">Year</option>
-    <option value="type">Publication type</option>
+    <option value="type">Type</option>
   </select>
 </div>
 

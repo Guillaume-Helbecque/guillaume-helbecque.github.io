@@ -5,7 +5,7 @@ title: "Parallel and Grid Computing"
 summary: >
   todo
 
-formation: "Licence"
+formation: "Master"
 category: "HPC"
 
 institution: "Université du Luxembourg"
