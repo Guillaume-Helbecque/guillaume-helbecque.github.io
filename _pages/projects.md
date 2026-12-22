@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Research projects
-permalink: /projects/
+permalink: /research-projects/
 description:
 nav: false
 

@@ -6,13 +6,13 @@ nav_order: 2
 dropdown: true
 children:
   - title: Research projects
-    permalink: /projects/
+    permalink: /research-projects/
   - title: divider
   - title: Supervision
     permalink: /supervision/
   - title: divider
   - title: Software
-    permalink: /repositories/
+    permalink: /software/
   - title: divider
   - title: Scientific animation
     permalink: /scientific-animation/

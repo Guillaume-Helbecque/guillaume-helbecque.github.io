@@ -1,6 +1,6 @@
 ---
 layout: page
-permalink: /repositories/
+permalink: /software/
 title: Software
 description: "A collection of software projects, tools, and research-oriented implementations that I develop and maintain or contribute to, particularly in the fields of high-performance computing, parallel programming, and combinatorial optimization."
 nav: false
