@@ -5,7 +5,7 @@ layout: default
 
 <p>
   {% if page.formation %}
-    <strong>Formation:</strong> {{ page.formation -}}
+    <strong>Formation:</strong> <a href="{{ page.formation_url }}">{{ page.formation -}}</a>
     {%- if page.level %} ({{ page.level }}){% endif %}
     <br>
   {% endif %}
@@ -15,6 +15,10 @@ layout: default
   {% endif %}
   {% if page.institution %}
     <strong>Institution:</strong> {{ page.institution }}
+    <br>
+  {% endif %}
+  {% if page.composante %}
+    <strong>Composante de formation:</strong> {{ page.composante }}
     <br>
   {% endif %}
   {% if page.year %}
@@ -33,10 +37,5 @@ layout: default
     <strong>Language:</strong> {{ page.language }}
   {% endif %}
 </p>
-
-{% if page.summary %}
-  <h3>Summary</h3>
-  {{ page.summary | markdownify }}
-{% endif %}
 
 {{ content }}

@@ -1,0 +1,12 @@
+{%- comment -%}
+  Formats a date such as "2024", "2024-09" or "2024-09-15" as "2024", "Sep 2024" or "Sep 2024".
+  Usage: {% include cv/format_date.liquid value=some_date %}, result in `formatted`.
+{%- endcomment -%}
+{%- assign raw_date = include.value | strip -%}
+{%- if raw_date.size == 4 -%}
+  {%- assign formatted = raw_date -%}
+{%- elsif raw_date.size == 7 -%}
+  {%- assign formatted = raw_date | append: "-01" | date: "%b %Y" -%}
+{%- else -%}
+  {%- assign formatted = raw_date | date: "%b %Y" -%}
+{%- endif -%}

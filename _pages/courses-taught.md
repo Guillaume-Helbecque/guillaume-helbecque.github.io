@@ -17,6 +17,7 @@ display_formations: ["BUT", "Licence", "Master"]
       <option value="formation" selected>Formation</option>
       <option value="category">Category</option>
     </select>
+
   </div>
 
   <div id="view-category" hidden>
@@ -31,7 +32,7 @@ display_formations: ["BUT", "Licence", "Master"]
 
   <div id="view-formation">
     {% for formation in page.display_formations %}
-      {% assign items = site.teachings | where: "formation", formation %}
+      {% assign items = site.teachings | where_exp: "item", "item.formation contains formation" %}
       {% if items.size > 0 %}
         <h2 class="category">{{ formation }}</h2>
         {% include teachings_cards.liquid projects=items %}

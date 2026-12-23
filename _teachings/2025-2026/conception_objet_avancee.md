@@ -1,19 +1,19 @@
 ---
 layout: teaching
+
 title: "Conception Objet Avancée"
-
-summary: >
-  todo
-
-formation: "Master"
+keywords: []
 category: "Programming"
+year: "2025-2026"
 
 institution: "Université de Lille"
+composante: "Faculté des sciences et technologies, département Informatique"
+formation: "Master Informatique"
+formation_url: https://www.fil.univ-lille.fr/portail/index.php?dipl=MInfo&label=Pr%C3%A9sentation
 level: "M1"
-language: "French"
+
 
 hours: "12 hours"
 format: "Tutorials (TD) and Practical Sessions (TP)"
-
-year: "2025-2026"
+language: "French"
 ---
